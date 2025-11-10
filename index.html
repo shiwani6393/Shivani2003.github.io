@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shivani Mishra — Frontend Web Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent:#4CB3FF;
+      --bg: linear-gradient(135deg, #0A1A27, #0F2233, #1B2E3F);
+      --card:#112330;
+      --text:#f4f4f4;
+      --muted:#9c9c9c;
+    }
+    body {
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      margin:0;
+      background: linear-gradient(145deg, #0A1A27, #0E2A3D, #1476B8);
+      background-attachment: fixed;
+      color:var(--text);
+      animation: fadeIn 1.2s ease;
+    }
+    .hero { background:linear-gradient(90deg,rgba(13,110,253,0.06),transparent); padding:60px 0 }
+    .name { font-weight:700; font-size:clamp(1.6rem,3vw,2.4rem) }
+    .role { color:var(--muted); margin-bottom:12px }
+    .skill-badge { border-radius:999px; padding:.35rem .7rem; border:1px solid #e9ecef; margin:.15rem; display:inline-block }
+    .project-card {
+      /* background: linear-gradient(135deg, #0E2A3D, #1476B8); */
+      /* background: linear-gradient(145deg, #0A1A27, #0E2A3D, #1476B8); */
+      background: linear-gradient(145deg, #0A1A27, #0E2A3D, #2d678f);
+      border:none;
+      color:#ffffff !important;
+      transition:transform .25s ease, box-shadow .25s ease, background .4s ease;
+      border-radius:15px;
+    }
+    .project-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      /* background: linear-gradient(135deg, #1A3B52, #1D8FE3); */
+      box-shadow:0 12px 35px rgba(0, 149, 255, 0.35);
+    }
+    .contact-card{background: linear-gradient(135deg, #0E2A3D, #1476B8); color:#ffffff !important; border:none; box-shadow:0 8px 25px rgba(0,0,0,0.3); border-radius:15px;} footer {
+      padding:30px 0;
+      background: linear-gradient(135deg, #0A1A27, #0E2A3D);
+      margin-top:40px;
+    }
+    .contact-card a { word-break:break-all }
+    @media (min-width:992px){ .hero{ padding:100px 0 } }
+    .btn,.nav-link { transition:0.3s; }
+    .btn:hover,.nav-link:hover { opacity:.85; transform:translateY(-2px); }
+    html { scroll-behavior:smooth; }
+    .reveal { opacity:0; transform:translateY(20px); transition:.8s ease; }
+    .reveal.show { opacity:1; transform:translateY(0); }
+    .profile-img { width:180px; height:180px; border-radius:50%; object-fit:cover; display:block; margin:auto; }
+  
+    @keyframes fadeIn {
+      from { opacity:0; transform: translateY(20px); }
+      to { opacity:1; transform: translateY(0); }
+    }
+    .card, .skill-badge {
+      animation: fadeIn 1s ease;
+    }
+  
+    @media (max-width: 991px) {
+      .navbar-toggler-icon { filter: invert(0) !important; }
+      .navbar-toggler { border-color:#000 !important; }
+      
+      .navbar-collapse {
+        background: linear-gradient(135deg, #0A1A27, #0E2A3D, #1476B8);
+        padding: 20px;
+        border-radius: 0 0 12px 12px;
+      }
+      .nav-link {
+        color: #ffffff !important;
+        padding: 10px 0;
+      }
+      .navbar-brand {
+        color: #ffffff !important;
+      }
+      .navbar-toggler {
+        border-color: #ffffff;
+      }
+      .navbar-toggler-icon {
+        filter: invert(0) !important;
+      }
+    }
+    .text-muted { color: #0d6efd !important; }
+</style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Shivani Mishra</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <p class="role"> Website Developer</p>
+          <h1 class="name">Hi — I'm <span style="color:var(--accent)">Shivani Mishra</span></h1>
+          <p class="lead">I build responsive, user-first websites using HTML, CSS, JavaScript, Bootstrap, PHP and MySQL.
+            I create solutions that look great and perform reliably.</p>
+          <div class="mt-4">
+            <a class="btn btn-primary btn-lg me-2" href="#projects">See Projects</a>
+            <a class="btn btn-outline-secondary btn-lg me-2" href="mailto:shivimishra875@gmail.com">Contact Me</a>
+            <a class="btn btn-warning btn-lg" href="shiwani6393.pdf" download style="margin-top: 10px;">Download Resume</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-5 mt-4 mt-lg-0">
+          <div class="card shadow-sm p-3">
+            <img class="img-fluid rounded-circle" src="New Project.jpg" alt="img" style="width:180px;height:180px;object-fit:cover;margin:auto;display:block; margin-top:10px;">
+            <div class="mt-3">
+              <strong>Quick Info</strong>
+              <p class="mb-0">Email: <a href="mailto:shivimishra875@gmail.com">shivimishra875@gmail.com</a></p>
+              <p class="mb-0">Phone: <a href="tel:+916393200498">+91 63932 00498</a></p>
+              <p class="mb-0">LinkedIn: <a href="https://www.linkedin.com/in/shivani-mishra-b35ab136a">shivani-mishra</a></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+
+    <section id="about" class="mb-5">
+      <div class="row">
+        <div class="col-lg-8">
+          <h3>About Me</h3>
+          <p>I design and develop modern, responsive websites focused on usability and performance. My work spans from small business websites to more complex CMS-driven sites using PHP / MySQL and WordPress. I enjoy turning client goals into clean, maintainable code.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="mb-5">
+      <h3>Experience</h3>
+      <ul class="mt-3">
+        <li><strong>Current Company:</strong> Frontend Web Developer at <strong>Retailsera Digital Marketing Agency, Thane, Mumbai</strong> <em>(October 2025 – Present)</em>. I have worked on <strong>20+ live projects</strong> including Rosewood Spa Andheri, Viva Spain Kolkata, and The Nail Club Studio. My responsibilities include complete website development, UI/UX improvements, SEO-friendly structures, GMB optimization, performance improvements, and maintaining modern responsive layouts.</li>
+
+        <li><strong>Previous Company:</strong> Web Developer at <strong>Itarsia India Limited, Malad West, Mumbai</strong> <em>(25 June 2025 – 31 September 2025)</em>. I independently worked on <strong>15+ websites</strong> including Out of Box Living, Oasis Industrial Solutions, Open Waters Swims India, King Vacations, and MagPrism (under construction). I handled full frontend development, responsive layouts, form integration, UI planning, testing, and performance optimization.</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="mb-5">
+      <h3>Skills</h3>
+      <div class="mt-3 d-flex flex-wrap align-items-center">
+
+        <span class="skill-badge d-flex align-items-center">
+          <svg width="20" height="20" viewBox="0 0 128 128" class="me-2"><path fill="#E44D26" d="M19.5 3.1l8.2 92.2 36.2 10.1 36.3-10.1 8.3-92.2H19.5z"></path><path fill="#F16529" d="M64 109.4l29.2-8.1 7-78.3H64v86.4z"></path></svg>
+          HTML
+        </span>
+
+        <span class="skill-badge d-flex align-items-center">
+          <svg width="20" height="20" viewBox="0 0 128 128" class="me-2"><path fill="#1572B6" d="M19 3l8.1 92.2 36.2 10.1 36.3-10.1L107.9 3H19z"></path><path fill="#33A9DC" d="M64 109.4l29.2-8.1 7-78.3H64v86.4z"></path></svg>
+          CSS
+        </span>
+
+        <span class="skill-badge d-flex align-items-center">
+          <svg width="20" height="20" viewBox="0 0 128 128" class="me-2"><path fill="#F7DF1E" d="M1.408 1.408h125.184v125.185H1.408z"></path><path d="M82.337 95.177c2.545 4.163 5.834 7.193 11.668 7.193 4.899 0 8.024-2.449 8.024-5.834 0-4.055-3.207-5.5-8.682-7.864l-2.976-1.273c-8.6-3.664-14.317-8.263-14.317-18.027 0-8.976 6.837-15.792 17.525-15.792 7.61 0 13.084 2.653 17.017 9.625l-9.278 5.961c-2.038-3.664-4.235-5.107-7.739-5.107-3.523 0-5.76 2.24-5.76 5.107 0 3.574 2.24 5.018 7.41 7.267l2.976 1.272c10.116 4.343 15.917 8.778 15.917 18.73 0 10.726-8.417 16.63-19.717 16.63-11.067 0-18.221-5.272-21.726-10.949l9.337-6.057zm-40.44.505c1.864 3.29 3.664 6.075 7.739 6.075 3.955 0 6.43-1.549 6.43-7.583V58.03h11.985v36.061c0 12.407-7.272 18.027-17.882 18.027-9.625 0-15.21-4.899-18.113-10.116l9.841-6.32z"></path></svg>
+          JavaScript
+        </span>
+
+        <span class="skill-badge d-flex align-items-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" class="me-2"><path fill="#7952B3" d="M12 0L1.605 3v13.59L12 24l10.395-7.41V3z"/></svg>
+          Bootstrap
+        </span>
+
+        <span class="skill-badge d-flex align-items-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" class="me-2"><path fill="#777BB4" d="M12 0L1.605 3v13.59L12 24l10.395-7.41V3z"/></svg>
+          PHP
+        </span>
+
+        <span class="skill-badge d-flex align-items-center">
+          <svg width="20" height="20" viewBox="0 0 128 128" class="me-2"><path fill="#00618A" d="M64 0L1.605 21v86L64 128l62.395-21V21z"></path></svg>
+          MySQL
+        </span>
+
+        <span class="skill-badge d-flex align-items-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" class="me-2"><path fill="#28A745" d="M3 3h18v18H3z"/></svg>
+          Responsive Design
+        </span>
+
+      </div>
+    </section>
+
+    <section id="projects" class="mb-5">
+      <h3>My Projects</h3>
+      <p class="text-muted">A selection of recent websites I developed or contributed to. Click to visit live sites.</p>
+
+      <div class="row gy-4">
+
+        <div class="col-md-6 col-lg-4">
+          <a class="text-decoration-none text-dark" href="https://outofboxliving.com/" target="_blank" rel="noopener">
+            <div class="card project-card h-100">
+              <div class="card-body" style="color:#ffffff !important;">
+                <h5 class="card-title">Out of Box Living</h5>
+                <p class="card-text">Full frontend development for an interior-lifestyle e-commerce website.</p>
+                <small class="text-muted">Technologies: HTML, CSS, JavaScript, Bootstrap</small>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a class="text-decoration-none text-dark" href="https://www.oasisindustrialsolutions.com/" target="_blank" rel="noopener">
+            <div class="card project-card h-100">
+              <div class="card-body" style="color:#ffffff !important;">
+                <h5 class="card-title">Oasis Industrial Solutions</h5>
+                <p class="card-text">Created multi-page corporate website with forms and service showcase pages.</p>
+                <small class="text-muted">Technologies: HTML, CSS, PHP, MySQL</small>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a class="text-decoration-none text-dark" href="https://www.openwaterswimsindia.com/" target="_blank" rel="noopener">
+            <div class="card project-card h-100">
+              <div class="card-body" style="color:#ffffff !important;">
+                <h5 class="card-title">Open Waters Swims India</h5>
+                <p class="card-text">Sports coaching website with schedule, gallery and responsive UI.</p>
+                <small class="text-muted">Technologies: HTML, CSS, JS</small>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a class="text-decoration-none text-dark" href="https://www.kingvacations.in/" target="_blank" rel="noopener">
+            <div class="card project-card h-100">
+              <div class="card-body" style="color:#ffffff !important;">
+                <h5 class="card-title">King Vacations</h5>
+                <p class="card-text">Travel agency website with package listings and inquiries.</p>
+                <small class="text-muted">Technologies: HTML, CSS, Bootstrap</small>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a class="text-decoration-none text-dark" href="https://magprism.com/" target="_blank" rel="noopener">
+            <div class="card project-card h-100">
+              <div class="card-body" style="color:#ffffff !important;">
+                <h5 class="card-title">MagPrism</h5>
+                <p class="card-text">Corporate website currently under construction. Contributed to UI foundation.</p>
+                <small class="text-muted">Technologies: HTML, CSS, JS</small>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a class="text-decoration-none text-dark" href="https://rosewoodspainandheri.com/" target="_blank" rel="noopener">
+            <div class="card project-card h-100">
+              <div class="card-body" style="color:#ffffff !important;">
+                <h5 class="card-title">Rosewood Spa Andheri</h5>
+                <p class="card-text">Spa website with gallery, service sections and booking structure.</p>
+                <small class="text-muted">Technologies: HTML, CSS, Bootstrap, PHP</small>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a class="text-decoration-none text-dark" href="https://vivaspainkolkata.com/" target="_blank" rel="noopener">
+            <div class="card project-card h-100">
+              <div class="card-body" style="color:#ffffff !important;">
+                <h5 class="card-title">Viva Spain Kolkata</h5>
+                <p class="card-text">Restaurant-stylebusiness site showcasing menus & events.</p>
+                <small class="text-muted">Technologies: HTML, CSS, JS</small>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a class="text-decoration-none text-dark" href="https://thenailclubstudio.com/" target="_blank" rel="noopener">
+            <div class="card project-card h-100">
+              <div class="card-body" style="color:#ffffff !important;">
+                <h5 class="card-title">The Nail Club Studio</h5>
+                <p class="card-text">Beauty studio website with services, gallery and booking UI.</p>
+                <small class="text-muted">Technologies: HTML, CSS, Bootstrap</small>
+              </div>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="mb-5">
+      <h3>Contact</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="card contact-card p-3" style="background: linear-gradient(135deg,#0E2A3D,#1476B8); color:#ffffff; border:none; border-radius:15px; box-shadow:0 8px 25px rgba(0,0,0,0.3);">
+            <h5>Get in touch</h5>
+            <p class="mb-1"><strong>Email:</strong> <a href="mailto:shivimishra875@gmail.com">shivimishra875@gmail.com</a></p>
+            <p class="mb-1"><strong>Phone:</strong> <a href="tel:+916393200498">+91 63932 00498</a></p>
+            <p class="mb-0"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shivani-mishra-b35ab136a">View profile</a></p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <p class="text-muted">Contact via email or phone.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container text-center">
+      <p class="mb-1">© <span id="year"></span> Shivani Mishra — Frontend Web Developer</p>
+      <p class="small text-muted mb-0">Built with HTML, CSS, JavaScript, Bootstrap, PHP & MySQL</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script> document.getElementById('year').textContent = new Date().getFullYear(); </script>
+
+  <a href="https://wa.me/916393200498" class="whatsapp-float" target="_blank" rel="noopener">
+    <img src="whatsapp (1).png" alt="img">
+  </a>
+
+  <style>
+    .whatsapp-float { position:fixed; width:60px; height:60px; bottom:25px; right:25px; background:#25D366; color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,0.3); z-index:999; transition:.3s; }
+    .whatsapp-float:hover { transform:scale(1.1); }
+  </style>
+
+  <script>
+    const reveals=document.querySelectorAll('.reveal');
+    const observer=new IntersectionObserver(entries=>{ entries.forEach(entry=>{ if(entry.isIntersecting){ entry.target.classList.add('show'); } }); });
+    reveals.forEach(el=>observer.observe(el));
+  </script>
+
+</body>
+</html>
